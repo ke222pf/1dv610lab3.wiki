@@ -16,7 +16,7 @@
 |----------------|------------------------------------------------|
 | Reference ID   | 2                                              |
 | Primary Actor  | User                                           |
-| Description    | User wants to guess letter.                    |
+| Description    | User wants to guess a letter.                    |
 | Pre-condition  | server up and running. User must be logged in. |
 | Post-condition | User has successfully posted a letter.         |
 | Main scenario  | user provides a guess.                         |
