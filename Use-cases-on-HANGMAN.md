@@ -1,4 +1,4 @@
-Welcome to the 1dv610lab3 wiki!
+
 | Use case       | 1                                              |
 |----------------|------------------------------------------------|
 | Reference ID   | 1                                              |
@@ -8,7 +8,7 @@ Welcome to the 1dv610lab3 wiki!
 | Post-condition | User can successfully play hang man.           |
 | Main scenario  | User has logged in and wants to play hang man. |
 | 1              | User clicks on button "Start Game"             |
-| 2              | sytem render the game view.                                             |
+| 2              | sytem render the game view.                    |
 
 
 
