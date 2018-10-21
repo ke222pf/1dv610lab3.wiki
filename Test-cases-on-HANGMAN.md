@@ -89,7 +89,7 @@ Tv – hang man word.
 *	System shall successfully display first fail view.
 
 
-# Test case 3: User provides a correct guess.
+# Test case 2.4: User provides a correct guess.
 ## Use case 2.2
 
 ### Input:
