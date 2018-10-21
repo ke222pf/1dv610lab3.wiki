@@ -41,7 +41,7 @@
 |----------------|---------------------------------------------------------------------|
 | Reference ID   | 2.2                                                                 |
 | Primary Actor  | User                                                                |
-| Description    | User wants to guess, and the guess on a letter that is in the word. |
+| Description    | User wants to guess, and the guess is a letter in the word. |
 | Pre-condition  | server up and running. User must be logged in.                      |
 | Post-condition | system prints out that the guess was correct.                       |
 | Main scenario  | user provides a correct guess.                                      |
