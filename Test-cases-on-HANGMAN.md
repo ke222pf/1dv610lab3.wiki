@@ -35,7 +35,7 @@ Log in with the user: https://github.com/dntoll/1dv610/blob/master/assignments/A
 *	System prints out result right/wrong.
 
 ### Expected Results: 
-*	System shall successfully display the right letter on the dashed line / first fail view.
+*	System shall successfully display the right letter on the dashed line or first fail view.
 
 
 # Test case 2.2: Disable button after the user provides a guess.
