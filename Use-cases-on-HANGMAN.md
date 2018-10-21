@@ -21,7 +21,7 @@
 | Post-condition | User has successfully posted a letter.         |
 | Main scenario  | user provides a guess.                         |
 | 1              | User clicks on any letter.                     |
-| 2              | System prints out result. and disables the clicked button|
+| 2              | System prints out result.|
 
 
 
